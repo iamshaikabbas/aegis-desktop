@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,
+body,
+#root{
+    width:100%;
+    height:100%;
+}
+
+body{
+    overflow:hidden;
+    background:#0B0B12;
+    color:white;
+    font-family:Inter,Segoe UI,sans-serif;
+}
